@@ -1,0 +1,5 @@
+com\app\authservice\repo\UserRepo.class
+com\app\authservice\model\AppUser.class
+com\app\authservice\controller\AuthController.class
+com\app\authservice\security\JwtUtil.class
+com\app\authservice\AuthserviceApplication.class

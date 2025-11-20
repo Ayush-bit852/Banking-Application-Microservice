@@ -1,0 +1,4 @@
+com\app\loanservice\repo\LoanRepo.class
+com\app\loanservice\LoanserviceApplication.class
+com\app\loanservice\controller\LoanController.class
+com\app\loanservice\model\Loan.class
